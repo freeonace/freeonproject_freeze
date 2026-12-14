@@ -1,0 +1,97 @@
+@charset "UTF-8";
+@layer config, root, reboot, layout, component, team, utilities;
+
+:root, :host {
+	color-scheme: light dark;
+	--black: #0F0F0F;
+	--white: #F5F5F5;
+	--primary: light-dark(#00685F, #EBA5B8);
+	--body-bg: light-dark(
+		color-mix(in srgb, white 90%, darkslateblue),
+		color-mix(in srgb, black 92.5%, lightblue)
+	);
+
+	--body-fg: light-dark(var(--black), var(--white));
+
+	--body-cg: light-dark(var(--white), var(--black));
+
+	--card-bg: light-dark(
+		color-mix(in srgb, var(--body-bg) 50%, white),
+		color-mix(in srgb, var(--body-bg) 80%, darkslategray)
+	);
+}
+
+[data-theme-pref="light"] { color-scheme: light; }
+[data-theme-pref="dark"] { color-scheme: dark; }
+
+[data-theme="nations"] {
+	--primary: light-dark(#2457C5, #4F8FE8);
+
+	--body-bg: light-dark(
+		color-mix(in srgb, white 90%, var(--primary)),
+		color-mix(in srgb, black 87.5%, var(--primary))
+	);
+}
+
+[data-theme="continental"] {}
+
+[data-theme="challenge"] {}
+
+[data-theme="champions"] {}
+
+@layer config {
+	:root, :host {
+		--font-main: "Antic", serif;
+		--z-navbar: 1000;
+	}
+}
+
+@layer root {
+	html {
+		scroll-behavior: smooth;
+	}
+
+	::selection {
+		background: light-dark(
+			color-mix(in srgb, darkblue 15%, transparent),
+			color-mix(in srgb, lightblue 20%, transparent)
+		);
+	}
+}
+
+@layer reboot {
+	*,::before,::after {
+		box-sizing: border-box;
+	}
+
+	body {
+		margin: 0;
+		font-family: var(--font-main);
+		font-weight: 400;
+		font-style: normal;
+		font-size: 1rem;
+		background-color: var(--body-bg);
+		color: var(--body-fg);
+	}
+
+	img, svg {
+		display: block;
+		max-width: 100%;
+	}
+
+	button, input {
+		font: inherit;
+	}
+}
+
+@layer layout {}
+
+@layer component {
+	.card {
+		background-color: var(--card-bg);
+	}
+}
+
+@layer team {}
+
+@layer utilities {}
