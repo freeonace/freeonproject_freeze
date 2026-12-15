@@ -1,0 +1,274 @@
+:root, :host {
+	color-scheme: light dark;
+	--black: #0F0F0F;
+	--white: #F5F5F5;
+	--blue: dodgerblue;
+	--red: red;
+	--gray: dimgray;
+	--yellow: yellow;
+	--cyan: cyan;
+	--purple: mediumpurple;
+	--green: green;
+
+	--blue-100: color-mix(in oklch, var(--white) 90%, var(--blue));
+	--blue-200: color-mix(in oklch, var(--white) 75%, var(--blue));
+	--blue-300: color-mix(in oklch, var(--white) 50%, var(--blue));
+	--blue-400: color-mix(in oklch, var(--white) 25%, var(--blue));
+	--blue-500: var(--blue);
+	--blue-600: color-mix(in oklch, var(--black) 15%, var(--blue));
+	--blue-700: color-mix(in oklch, var(--black) 30%, var(--blue));
+	--blue-800: color-mix(in oklch, var(--black) 45%, var(--blue));
+	--blue-900: color-mix(in oklch, var(--black) 60%, var(--blue));
+
+	--red-100: color-mix(in oklch, var(--white) 90%, var(--red));
+	--red-200: color-mix(in oklch, var(--white) 75%, var(--red));
+	--red-300: color-mix(in oklch, var(--white) 50%, var(--red));
+	--red-400: color-mix(in oklch, var(--white) 25%, var(--red));
+	--red-500: var(--red);
+	--red-600: color-mix(in oklch, var(--black) 15%, var(--red));
+	--red-700: color-mix(in oklch, var(--black) 30%, var(--red));
+	--red-800: color-mix(in oklch, var(--black) 45%, var(--red));
+	--red-900: color-mix(in oklch, var(--black) 60%, var(--red));
+
+	--gray-100: color-mix(in oklch, var(--white) 90%, var(--gray));
+	--gray-200: color-mix(in oklch, var(--white) 75%, var(--gray));
+	--gray-300: color-mix(in oklch, var(--white) 50%, var(--gray));
+	--gray-400: color-mix(in oklch, var(--white) 25%, var(--gray));
+	--gray-500: var(--gray);
+	--gray-600: color-mix(in oklch, var(--black) 15%, var(--gray));
+	--gray-700: color-mix(in oklch, var(--black) 30%, var(--gray));
+	--gray-800: color-mix(in oklch, var(--black) 45%, var(--gray));
+	--gray-900: color-mix(in oklch, var(--black) 60%, var(--gray));
+
+	--yellow-100: color-mix(in oklch, var(--white) 90%, var(--yellow));
+	--yellow-200: color-mix(in oklch, var(--white) 75%, var(--yellow));
+	--yellow-300: color-mix(in oklch, var(--white) 50%, var(--yellow));
+	--yellow-400: color-mix(in oklch, var(--white) 25%, var(--yellow));
+	--yellow-500: var(--yellow);
+	--yellow-600: color-mix(in oklch, var(--black) 15%, var(--yellow));
+	--yellow-700: color-mix(in oklch, var(--black) 30%, var(--yellow));
+	--yellow-800: color-mix(in oklch, var(--black) 45%, var(--yellow));
+	--yellow-900: color-mix(in oklch, var(--black) 60%, var(--yellow));
+
+	--cyan-100: color-mix(in oklch, var(--white) 90%, var(--cyan));
+	--cyan-200: color-mix(in oklch, var(--white) 75%, var(--cyan));
+	--cyan-300: color-mix(in oklch, var(--white) 50%, var(--cyan));
+	--cyan-400: color-mix(in oklch, var(--white) 25%, var(--cyan));
+	--cyan-500: var(--cyan);
+	--cyan-600: color-mix(in oklch, var(--black) 15%, var(--cyan));
+	--cyan-700: color-mix(in oklch, var(--black) 30%, var(--cyan));
+	--cyan-800: color-mix(in oklch, var(--black) 45%, var(--cyan));
+	--cyan-900: color-mix(in oklch, var(--black) 60%, var(--cyan));
+
+	--purple-100: color-mix(in oklch, var(--white) 90%, var(--purple));
+	--purple-200: color-mix(in oklch, var(--white) 75%, var(--purple));
+	--purple-300: color-mix(in oklch, var(--white) 50%, var(--purple));
+	--purple-400: color-mix(in oklch, var(--white) 25%, var(--purple));
+	--purple-500: var(--purple);
+	--purple-600: color-mix(in oklch, var(--black) 15%, var(--purple));
+	--purple-700: color-mix(in oklch, var(--black) 30%, var(--purple));
+	--purple-800: color-mix(in oklch, var(--black) 45%, var(--purple));
+	--purple-900: color-mix(in oklch, var(--black) 60%, var(--purple));
+
+	--green-100: color-mix(in oklch, var(--white) 90%, var(--green));
+	--green-200: color-mix(in oklch, var(--white) 75%, var(--green));
+	--green-300: color-mix(in oklch, var(--white) 50%, var(--green));
+	--green-400: color-mix(in oklch, var(--white) 25%, var(--green));
+	--green-500: var(--green);
+	--green-600: color-mix(in oklch, var(--black) 15%, var(--green));
+	--green-700: color-mix(in oklch, var(--black) 30%, var(--green));
+	--green-800: color-mix(in oklch, var(--black) 45%, var(--green));
+	--green-900: color-mix(in oklch, var(--black) 60%, var(--green));
+
+	--primary: light-dark(#00685F, #EBA5B8);
+	--body-bg: light-dark(
+		color-mix(in oklch, white 95%, var(--primary)),
+		color-mix(in oklch, black 80%, var(--primary))
+	);
+	--navbar-brand: light-dark(
+		color-mix(in oklch, black 75%, var(--primary)),
+		color-mix(in oklch, white 90%, var(--primary))
+	);
+	--body-fg: light-dark(var(--black), var(--white));
+	--body-sub: light-dark(var(--white), var(--black));
+
+	--navbar-primary: light-dark(
+		color-mix(in oklch, var(--primary) 5%, white),
+		color-mix(in oklch, var(--primary) 20%, black)
+	);
+
+	--navbar-secondary: light-dark(
+		color-mix(in oklch, white 15%, var(--body-bg)),
+		color-mix(in oklch, gray 15%, var(--body-bg))
+	);
+
+	--footer: light-dark(
+		color-mix(in oklch, white 25%, var(--body-bg)),
+		color-mix(in oklch, gray 10%, var(--body-bg))
+	);
+
+	--card-bg: light-dark(
+		color-mix(in oklch, var(--body-bg) 50%, white),
+		color-mix(in oklch, var(--body-bg) 80%, darkslategray)
+	);
+
+	--hover-shift: .08;
+	--hover: oklch(from var(--primary-link) calc(l - var(--hover-shift)) c h);
+
+	--body-1: light-dark(
+		color-mix(in oklch, lightgray 60%, var(--body-bg)),
+		color-mix(in oklch, darkgray 60%, var(--body-bg))
+	);
+	--body-2: light-dark(
+		color-mix(in oklch, lightgray 40%, var(--body-bg)),
+		color-mix(in oklch, darkgray 40%, var(--body-bg))
+	);
+	--body-3: light-dark(
+		color-mix(in oklch, lightgray 20%, var(--body-bg)),
+		color-mix(in oklch, darkgray 20%, var(--body-bg))
+	);
+	--body-4: light-dark(
+		color-mix(in oklch, lightgray 10%, var(--body-bg)),
+		color-mix(in oklch, darkgray 10%, var(--body-bg))
+	);
+	--border-color: light-dark(
+		color-mix(in srgb, lightgray 25%, var(--body-bg)),
+		color-mix(in srgb, darkgray 25%, var(--body-bg))
+	);
+
+	--primary-color: var(--primary);
+	--primary-fg: var(--primary);
+	--primary-dim-fg: light-dark(
+		color-mix(in oklch, var(--primary) 50%, lightgray),
+		color-mix(in oklch, var(--primary) 75%, darkgray)
+	);
+	--primary-bg: var(--primary);
+	--primary-tint-bg: light-dark(
+		color-mix(in oklch, var(--primary) 25%, white),
+		color-mix(in oklch, var(--primary) 30%, black)
+	);
+	--primary-dim-bg: light-dark(
+		color-mix(in oklch, var(--primary) 50%, white),
+		color-mix(in oklch, var(--primary) 50%, black)
+	);
+	--primary-border: var(--primary);
+	--primary-focus: light-dark(
+		color-mix(in oklch, var(--primary) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 75%, var(--body-bg)));
+	--primary-sub: var(--body-sub);
+	--primary-link: var(--primary);
+
+	--secondary-color: var(--gray-500);
+	--secondary-fg: light-dark(var(--gray-600),var(--gray-400));
+	--secondary-dim-fg: light-dark(var(--gray-800),var(--gray-200));
+	--secondary-bg: var(--gray-500);
+	--secondary-tint-bg: light-dark(var(--gray-100),var(--gray-900));
+	--secondary-dim-bg: light-dark(var(--gray-200),var(--gray-800));
+	--secondary-border: light-dark(var(--gray-300),var(--gray-600));
+	--secondary-focus: light-dark(
+		color-mix(in oklch, var(--gray-500) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--gray-500) 75%, var(--body-bg)));
+	--secondary-sub: light-dark(var(--gray-900), var(--white));
+	--secondary-link: var(--gray-500);
+
+	--success-color: var(--green-500);
+	--success-fg: light-dark(var(--green-600),var(--green-400));
+	--success-dim-fg: light-dark(var(--green-800),var(--green-200));
+	--success-bg: var(--green-500);
+	--success-tint-bg: light-dark(var(--green-100),var(--green-900));
+	--success-dim-bg: light-dark(var(--green-200),var(--green-800));
+	--success-border: light-dark(var(--green-300),var(--green-600));
+	--success-focus: light-dark(
+		color-mix(in oklch, var(--green-500) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--green-500) 75%, var(--body-bg)));
+	--success-sub: var(--white);
+	--success-link: var(--green-500);
+
+	--danger-color: var(--red-500);
+	--danger-fg: light-dark(var(--red-600),var(--red-400));
+	--danger-dim-fg: light-dark(var(--red-800),var(--red-200));
+	--danger-bg: var(--red-500);
+	--danger-tint-bg: light-dark(var(--red-100),var(--red-900));
+	--danger-dim-bg: light-dark(var(--red-200),var(--red-800));
+	--danger-border: light-dark(var(--red-300),var(--red-600));
+	--danger-focus: light-dark(
+		color-mix(in oklch, var(--red-500) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--red-500) 75%, var(--body-bg)));
+	--danger-sub: var(--white);
+	--danger-link: var(--red-500);
+
+	--warning-color: var(--yellow-500);
+	--warning-fg: light-dark(var(--yellow-600),var(--yellow-400));
+	--warning-dim-fg: light-dark(var(--yellow-800),var(--yellow-200));
+	--warning-bg: var(--yellow-500);
+	--warning-tint-bg: light-dark(var(--yellow-100),var(--yellow-900));
+	--warning-dim-bg: light-dark(var(--yellow-200),var(--yellow-800));
+	--warning-border: light-dark(var(--yellow-300),var(--yellow-600));
+	--warning-focus: light-dark(
+		color-mix(in oklch, var(--yellow-500) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--yellow-500) 75%, var(--body-bg)));
+	--warning-sub: var(--gray-900);
+	--warning-link: var(--yellow-500);
+
+	--info-color: var(--cyan-500);
+	--info-fg: light-dark(var(--cyan-600),var(--cyan-400));
+	--info-dim-fg: light-dark(var(--cyan-800),var(--cyan-200));
+	--info-bg: var(--cyan-500);
+	--info-tint-bg: light-dark(var(--cyan-100),var(--cyan-900));
+	--info-dim-bg: light-dark(var(--cyan-200),var(--cyan-800));
+	--info-border: light-dark(var(--cyan-300),var(--cyan-600));
+	--info-focus: light-dark(
+		color-mix(in oklch, var(--cyan-500) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--cyan-500) 75%, var(--body-bg)));
+	--info-sub: var(--white);
+	--info-link: var(--cyan-500);
+
+	--link-color: var(--blue-500);
+	--link-fg: light-dark(var(--blue-600),var(--blue-400));
+	--link-dim-fg: light-dark(var(--blue-800),var(--blue-200));
+	--link-bg: var(--blue-500);
+	--link-tint-bg: light-dark(var(--blue-100),var(--blue-900));
+	--link-dim-bg: light-dark(var(--blue-200),var(--blue-800));
+	--link-border: light-dark(var(--blue-300),var(--blue-600));
+	--link-focus: light-dark(
+		color-mix(in oklch, var(--blue-500) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--blue-500) 75%, var(--body-bg)));
+	--link-sub: var(--white);
+	--link-link: var(--blue-500);
+
+	--special-color: var(--purple-500);
+	--special-fg: light-dark(var(--purple-600),var(--purple-400));
+	--special-dim-fg: light-dark(var(--purple-800),var(--purple-200));
+	--special-bg: var(--purple-500);
+	--special-tint-bg: light-dark(var(--purple-100),var(--purple-900));
+	--special-dim-bg: light-dark(var(--purple-200),var(--purple-800));
+	--special-border: light-dark(var(--purple-300),var(--purple-600));
+	--special-focus: light-dark(
+		color-mix(in oklch, var(--purple-500) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--purple-500) 75%, var(--body-bg)));
+	--special-sub: var(--white);
+	--special-link: var(--purple-500);
+}
+
+[data-theme-pref="light"] { color-scheme: light; }
+[data-theme-pref="dark"] { color-scheme: dark; }
+
+[data-theme="nations"] {
+	--primary: light-dark(#2457C5, #4F8FE8);
+
+	--body-bg: light-dark(
+		color-mix(in oklch, white 90%, var(--primary)),
+		color-mix(in oklch, black 87.5%, var(--primary))
+	);
+
+	--navbar-brand: light-dark(
+		color-mix(in oklch, black 60%, var(--primary)),
+		color-mix(in oklch, white 70%, var(--primary))
+	);
+}
+
+[data-theme="continental"] {}
+
+[data-theme="challenge"] {}
+
+[data-theme="champions"] {}

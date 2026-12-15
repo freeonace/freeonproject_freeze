@@ -1,0 +1,127 @@
+:is(.button, .button-outline, .button-tint, .button-ghost, .button-toggle, .button-sm, .button-md, .button-lg, .button-xl) {
+	--btn-bg: var(--theme-bg, var(--body-3));
+	--btn-fg: var(--theme-sub, var(--body-fg));
+	--btn-border: var(--theme-border, var(--border-color));
+	--btn-border-width: var(--border-width);
+	--btn-border-radius: var(--radius-base);
+	--btn-outline: var(--theme-focus, var(--body-3));
+
+	--btn-py: var(--space-1);
+	--btn-px: var(--space-2);
+	--btn-fs: var(--fs-base);
+	--btn-lh: var(--line-height);
+
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--space-1);
+	padding: var(--btn-py) var(--btn-px);
+	border-radius: var(--btn-border-radius);
+	border: solid var(--btn-border) var(--btn-border-width);
+	line-height: var(--btn-lh);
+	font-size: var(--btn-fs);
+	background-color: var(--btn-bg);
+	color: var(--btn-fg);
+	text-decoration: none;
+	cursor: pointer;
+	white-space: nowrap;
+	transition:
+		background-color var(--transition-base) ease-in-out,
+		color var(--transition-base) ease-in-out,
+		border-color var(--transition-base) ease-in-out,
+		outline var(--transition-base) ease-in-out;
+
+	&:hover {
+		background-color: var(--btn-hover-bg, var(--theme-hover, var(--body-2)));
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--btn-outline);
+		outline-offset: 1px;
+	}
+
+	&:disabled, &.disabled {
+		opacity: .5;
+		pointer-events: none;
+		cursor: not-allowed;
+	}
+}
+
+.button-sm {
+	--btn-py: calc(var(--space-1) * 0.5);
+	--btn-px: calc(var(--space-1) * 1.25);
+	--btn-fs: var(--fs-sm);
+	border-radius: calc(var(--radius-base) * .5);
+}
+
+.button-md {
+	--btn-py: var(--space-1);
+	--btn-px: var(--space-2);
+	--btn-fs: var(--fs-base);
+}
+
+.button-lg {
+	--btn-py: calc(var(--space-1) * 1.5);
+	--btn-px: var(--space-3);
+	--btn-fs: var(--fs-5);
+	border-radius: calc(var(--radius-base) * 1.25);
+}
+
+.button-xl {
+	--btn-py: var(--space-2);
+	--btn-px: var(--space-4);
+	--btn-fs: var(--fs-4);
+	border-radius: calc(var(--radius-base) * 1.5);
+}
+
+.button-outline {
+	--btn-bg: transparent;
+	--btn-fg: var(--theme-color, var(--theme-fg, var(--body-fg)));
+	--btn-hover-bg: var(--theme-bg);
+
+	&:hover {
+		--btn-fg: var(--theme-sub);
+	}
+}
+
+.button-tint {
+	--btn-bg: var(--theme-tint-bg, var(--body-3));
+	--btn-fg: var(--theme-fg, var(--body-fg));
+	--btn-dim: var(--theme-dim-bg, var(--body-4));
+	--btn-border: transparent;
+	--btn-hover-bg: color-mix(in oklch, var(--btn-dim) 35%, var(--btn-bg));
+}
+
+.button-ghost {
+	--btn-bg: transparent;
+	--btn-fg: var(--body-fg, var(--theme-sub));
+	--btn-border: transparent;
+	--btn-hover-bg: var(--theme-tint-bg);
+
+	&:hover {
+		--btn-fg: var(--theme-fg);
+	}
+}
+
+.button-toggle {
+	padding: 0;
+	block-size: calc((var(--btn-py) * 2) + (var(--btn-fs) * var(--btn-lh)) + (var(--btn-border-width) * 2));
+	inline-size: calc((var(--btn-py) * 2) + (var(--btn-fs) * var(--btn-lh)) + (var(--btn-border-width) * 2));
+	aspect-ratio: 1;
+}
+
+.navbar-primary {
+	background-color: var(--navbar-primary);
+}
+
+.navbar-secondary {
+	background-color: var(--navbar-secondary);
+}
+
+.footer {
+	background-color: var(--footer);
+}
+
+.card {
+	background-color: var(--card-bg);
+}
