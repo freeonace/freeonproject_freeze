@@ -1,0 +1,78 @@
+:root, :host {
+	--primary: light-dark(#A12D38, #B9E76A);
+	--primary-color: var(--primary);
+	--primary-fg: var(--primary);
+	--primary-dim-fg: light-dark(
+		color-mix(in oklch, var(--primary) 75%, lightgray),
+		color-mix(in oklch, var(--primary) 75%, darkgray)
+	);
+	--primary-bg: var(--primary);
+	--primary-tint-bg: light-dark(
+		color-mix(in oklch, var(--primary) 25%, white),
+		color-mix(in oklch, var(--primary) 30%, black)
+	);
+	--primary-dim-bg: light-dark(
+		color-mix(in oklch, var(--primary) 50%, white),
+		color-mix(in oklch, var(--primary) 50%, black)
+	);
+	--primary-border: var(--primary);
+	--primary-focus: light-dark(
+		color-mix(in oklch, var(--primary) 50%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 75%, var(--body-bg)));
+	--primary-sub: var(--body-sub);
+	--primary-link: var(--primary);
+
+	--body-bg: light-dark(
+		color-mix(in oklch, white 95%, var(--primary)),
+		color-mix(in oklch, black 80%, var(--primary))
+	);
+	--navbar-brand: light-dark(
+		color-mix(in oklch, black 75%, var(--primary)),
+		color-mix(in oklch, white 90%, var(--primary))
+	);
+
+	--navbar-link: light-dark(
+		color-mix(in srgb, grey 50%, var(--navbar-brand)),
+		rgb(from var(--navbar-brand) calc(r * 0.8) calc(g * 0.8) calc(b * 0.8))
+	);
+
+	--navbar-primary: light-dark(
+		color-mix(in oklch, darkgray 10%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 20%, black)
+	);
+
+	--navbar-secondary: light-dark(
+		color-mix(in oklch, white 15%, var(--body-bg)),
+		color-mix(in oklch, gray 10%, var(--body-bg))
+	);
+
+	--footer: light-dark(
+		color-mix(in oklch, darkgray 30%, black),
+		color-mix(in oklch, gray 20%, var(--body-bg))
+	);
+
+	--card-bg: light-dark(
+		color-mix(in oklch, var(--body-bg) 50%, white),
+		color-mix(in oklch, var(--body-bg) 80%, darkslategray)
+	);
+}
+
+[data-theme="nations"] {
+	--primary: light-dark(#2457C5, #4F8FE8);
+
+	--body-bg: light-dark(
+		color-mix(in oklch, white 90%, var(--primary)),
+		color-mix(in oklch, black 87.5%, var(--primary))
+	);
+
+	--navbar-brand: light-dark(
+		color-mix(in oklch, black 60%, var(--primary)),
+		color-mix(in oklch, white 70%, var(--primary))
+	);
+}
+
+[data-theme="continental"] {}
+
+[data-theme="challenge"] {}
+
+[data-theme="champions"] {}

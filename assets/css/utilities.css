@@ -10,6 +10,22 @@
 	background-color: var(--base-bg);
 }
 
+.grow-0   { flex-grow: 0; }
+.grow     { flex-grow: 1; }
+
+.shrink-0 { flex-shrink: 0; }
+.shrink   { flex-shrink: 1; }
+
+.flex-1       { flex: 1 1 0%; }
+.flex-auto    { flex: 1 1 auto; }
+.flex-initial { flex: 0 1 auto; }
+.flex-none    { flex: none; }
+
+.basis-0    { flex-basis: 0; }
+.basis-auto { flex-basis: auto; }
+.basis-half { flex-basis: 50%; }
+.basis-full { flex-basis: 100%; }
+
 .r-0 { border-radius: var(--radius-0); }
 .r-1 { border-radius: var(--radius-1); }
 .r-2 { border-radius: var(--radius-2); }
@@ -65,6 +81,10 @@
 
 .place-center { place-items: center; }
 
+.text-start { text-align: left; }
+.text-center { text-align: center; }
+.text-end { text-align: right; }
+
 .fw-thin { font-weight: var(--fw-thin); }
 .fw-lighter { font-weight: var(--fw-lighter); }
 .fw-light { font-weight: var(--fw-light); }
@@ -94,6 +114,7 @@
 	--theme-border: var(--primary-border);
 	--theme-focus: var(--primary-focus);
 	--theme-sub: var(--primary-sub);
+	--theme-link: var(--primary-link);
 }
 
 .secondary-theme {
@@ -106,6 +127,7 @@
 	--theme-border: var(--secondary-border);
 	--theme-focus: var(--secondary-focus);
 	--theme-sub: var(--secondary-sub);
+	--theme-link: var(--secondary-link);
 }
 
 .success-theme {
@@ -118,6 +140,7 @@
 	--theme-border: var(--success-border);
 	--theme-focus: var(--success-focus);
 	--theme-sub: var(--success-sub);
+	--theme-link: var(--success-link);
 }
 
 .danger-theme {
@@ -130,6 +153,7 @@
 	--theme-border: var(--danger-border);
 	--theme-focus: var(--danger-focus);
 	--theme-sub: var(--danger-sub);
+	--theme-link: var(--danger-link);
 }
 
 .warning-theme {
@@ -142,6 +166,7 @@
 	--theme-border: var(--warning-border);
 	--theme-focus: var(--warning-focus);
 	--theme-sub: var(--warning-sub);
+	--theme-link: var(--warning-link);
 }
 
 .info-theme {
@@ -154,18 +179,20 @@
 	--theme-border: var(--info-border);
 	--theme-focus: var(--info-focus);
 	--theme-sub: var(--info-sub);
+	--theme-link: var(--info-link);
 }
 
-.link-theme {
-	--theme-color: var(--link-color);
-	--theme-fg: var(--link-fg);
-	--theme-dim: var(--link-dim-fg);
-	--theme-bg: var(--link-bg);
-	--theme-tint-bg: var(--link-tint-bg);
-	--theme-dim-bg: var(--link-dim-bg);
-	--theme-border: var(--link-border);
-	--theme-focus: var(--link-focus);
-	--theme-sub: var(--link-sub);
+.surface-theme {
+	--theme-color: var(--surface-color);
+	--theme-fg: var(--surface-fg);
+	--theme-dim: var(--surface-dim-fg);
+	--theme-bg: var(--surface-bg);
+	--theme-tint-bg: var(--surface-tint-bg);
+	--theme-dim-bg: var(--surface-dim-bg);
+	--theme-border: var(--surface-border);
+	--theme-focus: var(--surface-focus);
+	--theme-sub: var(--surface-sub);
+	--theme-link: var(--surface-link);
 }
 
 .special-theme {
@@ -178,6 +205,7 @@
 	--theme-border: var(--special-border);
 	--theme-focus: var(--special-focus);
 	--theme-sub: var(--special-sub);
+	--theme-link: var(--special-link);
 }
 
 .reverse-theme {
@@ -190,6 +218,7 @@
 	--theme-border: var(--reverse-border);
 	--theme-focus: var(--reverse-focus);
 	--theme-sub: var(--reverse-sub);
+	--theme-link: var(--reverse-link);
 }
 
 .primary-fg {
@@ -264,16 +293,16 @@
 	--fg-color: var(--info-sub);
 }
 
-.link-fg {
-	--fg-color: var(--link-fg);
+.surface-fg {
+	--fg-color: var(--surface-fg);
 }
 
-.link-dim-fg {
-	--fg-color: var(--link-dim-fg);
+.surface-dim-fg {
+	--fg-color: var(--surface-dim-fg);
 }
 
-.link-sub-fg {
-	--fg-color: var(--link-sub);
+.surface-sub-fg {
+	--fg-color: var(--surface-sub);
 }
 
 .special-fg {
@@ -372,16 +401,16 @@
 	--base-bg: var(--info-tint-bg);
 }
 
-.link-bg {
-	--base-bg: var(--link-bg);
+.surface-bg {
+	--base-bg: var(--surface-bg);
 }
 
-.link-dim-bg {
-	--base-bg: var(--link-dim-bg);
+.surface-dim-bg {
+	--base-bg: var(--surface-dim-bg);
 }
 
-.link-tint-bg {
-	--base-bg: var(--link-tint-bg);
+.surface-tint-bg {
+	--base-bg: var(--surface-tint-bg);
 }
 
 .special-bg {
@@ -559,6 +588,18 @@
 .pe-4 { padding-inline-end: var(--space-4); }
 .pe-5 { padding-inline-end: var(--space-5); }
 .pe-max { padding-inline-end: var(--space-6); }
+
+.static   { position: static; }
+.relative { position: relative; }
+.absolute { position: absolute; }
+.fixed    { position: fixed; }
+.sticky   { position: sticky; }
+
+.inset-0  { inset: 0; }
+.top-0    { inset-block-start: 0; }
+.bottom-0 { inset-block-end: 0; }
+.start-0  { inset-inline-start: 0; }
+.end-0    { inset-inline-end: 0; }
 
 @media ( width >= 425px ) {
 	.sm-flex { display: flex; }

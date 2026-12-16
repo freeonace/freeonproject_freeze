@@ -28,13 +28,13 @@ button, input {
 }
 
 a {
-	color: var(--theme-fg, var(--primary-link));
+	color: var(--theme-link, var(--primary, var(--primary-link)));
 	-webkit-text-decoration: underline;
 	text-decoration: underline;
 	text-underline-offset: .15em;
 
 	&:hover {
-		color: var(--hover);
+		color: oklch(from var(--theme-link, var(--primary-link)) calc(l - var(--hover-shift)) c h);
 	}
 }
 
