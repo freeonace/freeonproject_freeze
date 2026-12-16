@@ -1,7 +1,7 @@
 :is(.button, .button-outline, .button-tint, .button-ghost, .button-toggle, .button-sm, .button-md, .button-lg, .button-xl) {
 	--btn-bg: var(--theme-bg, var(--body-3));
 	--btn-fg: var(--theme-sub, var(--body-fg));
-	--btn-border: var(--theme-border, var(--border-color));
+	--btn-border: transparent;
 	--btn-border-width: var(--border-width);
 	--btn-border-radius: var(--radius-base);
 	--btn-outline: var(--theme-focus, var(--body-3));
@@ -78,9 +78,11 @@
 	--btn-bg: transparent;
 	--btn-fg: var(--theme-color, var(--theme-fg, var(--body-fg)));
 	--btn-hover-bg: var(--theme-bg);
+	--btn-border: var(--theme-border, var(--border-color));
 
 	&:hover {
 		--btn-fg: var(--theme-sub);
+		--btn-border: transparent;
 	}
 }
 
@@ -89,17 +91,17 @@
 	--btn-fg: var(--theme-fg, var(--body-fg));
 	--btn-dim: var(--theme-dim-bg, var(--body-4));
 	--btn-border: transparent;
-	--btn-hover-bg: color-mix(in oklch, var(--btn-dim) 35%, var(--btn-bg));
+	--btn-hover-bg: color-mix(in oklch, var(--btn-dim) 50%, var(--btn-bg));
 }
 
 .button-ghost {
 	--btn-bg: transparent;
 	--btn-fg: var(--body-fg, var(--theme-sub));
 	--btn-border: transparent;
-	--btn-hover-bg: var(--theme-tint-bg);
+	--btn-hover-bg: transparent;
 
 	&:hover {
-		--btn-fg: var(--theme-fg);
+		--btn-fg: var(--theme-fg, var(--primary-fg));
 	}
 }
 
@@ -123,5 +125,6 @@
 }
 
 .card {
+	min-width: 0;
 	background-color: var(--card-bg);
 }

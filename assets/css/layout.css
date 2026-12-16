@@ -8,9 +8,11 @@
 
 .row {
 	--columns: 12;
+	--space-y: var(--space-0);
+	--space-x: var(--space-2);
 	display: grid;
 	grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
-	gap: var(--space-2);
+	gap: var(--space-y) var(--space-x);
 }
 
 [class*="col-"] {
