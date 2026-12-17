@@ -140,8 +140,8 @@
 	position: relative;
 	word-wrap: break-word;
 	color: var(--card-color);
-
 }
+
 .card-body {
 	--card-body-space-x: var(--space-3);
 	--card-body-space-y: var(--space-3);

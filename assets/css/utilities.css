@@ -1,3 +1,8 @@
+:root, :host {
+	--border-col: var(--theme-border, var(--footer-border-content, var(--border-color)));
+	--border-size: var(--border-width);
+}
+
 [class*="-theme"] {
 	--theme-hover: oklch(from var(--btn-bg) calc(l - var(--hover-shift)) c h);
 }
@@ -9,6 +14,10 @@
 [class*="-bg"] {
 	background-color: var(--base-bg);
 }
+
+.border { border: solid var(--border-size) var(--border-col); }
+.border-inline { border-inline: solid var(--border-size) var(--border-col); }
+.border-block {	border-block: solid var(--border-size) var(--border-col); }
 
 .grow-0   { flex-grow: 0; }
 .grow     { flex-grow: 1; }

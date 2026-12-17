@@ -1,5 +1,5 @@
 :root, :host {
-	--primary: light-dark(#A12D38, #B9E76A);
+	--primary: light-dark(#00685F, #D7E96C);
 	--primary-color: var(--primary);
 	--primary-fg: var(--primary);
 	--primary-dim-fg: light-dark(
@@ -24,7 +24,7 @@
 
 	--body-bg: light-dark(
 		color-mix(in oklch, white 95%, var(--primary)),
-		color-mix(in oklch, black 80%, var(--primary))
+		color-mix(in oklch, black 85%, var(--primary))
 	);
 	--navbar-brand: light-dark(
 		color-mix(in oklch, black 75%, var(--primary)),
@@ -37,18 +37,23 @@
 	);
 
 	--navbar-primary: light-dark(
-		color-mix(in oklch, darkgray 10%, var(--body-bg)),
-		color-mix(in oklch, var(--primary) 20%, black)
+		color-mix(in oklch, gray 2.5%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 17.5%, black)
 	);
 
 	--navbar-secondary: light-dark(
-		color-mix(in oklch, white 15%, var(--body-bg)),
+		color-mix(in oklch, white 25%, var(--body-bg)),
 		color-mix(in oklch, gray 10%, var(--body-bg))
 	);
 
 	--footer: light-dark(
-		color-mix(in oklch, darkgray 30%, black),
-		color-mix(in oklch, gray 20%, var(--body-bg))
+		color-mix(in oklch, black 80%, var(--body-bg)),
+		color-mix(in oklch, darkgray 5%, var(--body-bg))
+	);
+
+	--data-link: light-dark(
+		color-mix(in srgb, var(--primary) 60%, white),
+		color-mix(in srgb, var(--primary) 85%, lightgray)
 	);
 
 	--card-bg: light-dark(
@@ -66,13 +71,129 @@
 	);
 
 	--navbar-brand: light-dark(
-		color-mix(in oklch, black 60%, var(--primary)),
-		color-mix(in oklch, white 70%, var(--primary))
+		color-mix(in oklch, black 50%, var(--primary)),
+		color-mix(in oklch, white 80%, var(--primary))
+	);
+
+	--navbar-primary: light-dark(
+		color-mix(in oklch, gray 5%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 25%, black)
+	);
+
+	--navbar-secondary: light-dark(
+		color-mix(in oklch, white 25%, var(--body-bg)),
+		color-mix(in oklch, black 70%, var(--primary))
+	);
+
+	--footer: light-dark(
+		color-mix(in oklch, darkgray 30%, black),
+		color-mix(in oklch, gray 20%, var(--body-bg))
+	);
+
+	--data-link: light-dark(
+		color-mix(in srgb, var(--primary) 60%, white),
+		color-mix(in srgb, var(--primary) 85%, lightgray)
 	);
 }
 
-[data-theme="continental"] {}
+[data-theme="continental"] {
+	--primary: light-dark(#6245C5, #9B85F2);
 
-[data-theme="challenge"] {}
+	--body-bg: light-dark(
+		color-mix(in srgb, white 92.5%, var(--primary)),
+		color-mix(in srgb, black 90%, var(--primary))
+	);
 
-[data-theme="champions"] {}
+	--navbar-brand: light-dark(
+		color-mix(in oklch, black 65%, var(--primary)),
+		color-mix(in oklch, white 80%, var(--primary))
+	);
+
+	--navbar-primary: light-dark(
+		color-mix(in oklch, lightgray 1%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 20%, black)
+	);
+
+	--navbar-secondary: light-dark(
+		color-mix(in oklch, white 20%, var(--body-bg)),
+		color-mix(in oklch, black 75%, var(--primary))
+	);
+
+	--footer: light-dark(
+		color-mix(in oklch, darkgray 30%, black),
+		color-mix(in oklch, gray 10%, var(--body-bg))
+	);
+
+	--data-link: light-dark(
+		color-mix(in srgb, var(--primary) 50%, white),
+		color-mix(in srgb, var(--primary) 60%, darkgray)
+	);
+}
+
+[data-theme="challenge"] {
+	--primary: light-dark(#7C5826, #C9A66B);
+
+	--body-bg: light-dark(
+		color-mix(in oklch, white 75%, var(--primary)),
+		color-mix(in oklch, black 82.5%, var(--primary))
+	);
+
+	--navbar-brand: light-dark(
+		color-mix(in oklch, black 50%, var(--primary)),
+		color-mix(in oklch, white 50%, var(--primary))
+	);
+
+	--navbar-primary: light-dark(
+		color-mix(in oklch, white 5%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 2.5%, black)
+	);
+
+	--navbar-secondary: light-dark(
+		color-mix(in oklch, white 50%, var(--body-bg)),
+		color-mix(in oklch, black 77.5%, var(--primary))
+	);
+
+	--footer: light-dark(
+		color-mix(in oklch, darkgray 30%, black),
+		color-mix(in oklch, gray 10%, var(--body-bg))
+	);
+
+	--data-link: light-dark(
+		color-mix(in srgb, var(--primary) 70%, white),
+		color-mix(in srgb, var(--primary) 50%, gray)
+	);
+}
+
+[data-theme="champions"] {
+	--primary: light-dark(#699BB1, #A9D0DF);
+
+	--body-bg: light-dark(
+		color-mix(in oklch, white 80%, var(--primary)),
+		color-mix(in oklch, black 80%, var(--primary))
+	);
+
+	--navbar-brand: light-dark(
+		color-mix(in oklch, black 75%, var(--primary)),
+		color-mix(in oklch, white 50%, var(--primary))
+	);
+
+	--navbar-primary: light-dark(
+		color-mix(in oklch, lightgray 10%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 20%, black)
+	);
+
+	--navbar-secondary: light-dark(
+		color-mix(in oklch, white 15%, var(--body-bg)),
+		color-mix(in oklch, black 70%, var(--primary))
+	);
+
+	--footer: light-dark(
+		color-mix(in oklch, darkgray 30%, black),
+		color-mix(in oklch, darkgray 10%, var(--body-bg))
+	);
+
+	--data-link: light-dark(
+		color-mix(in srgb, var(--primary) 50%, lightgray),
+		color-mix(in srgb, var(--primary) 90%, white)
+	);
+}
