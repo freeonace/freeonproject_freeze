@@ -232,6 +232,11 @@
 
 	--card-bg: var(--body-bg);
 	--gradient: linear-gradient(180deg, color-mix(var(--body-sub) 15%, transparent), color-mix(var(--body-sub) 0%, transparent));
+
+	--shadow-color: light-dark(
+		color-mix(in srgb, var(--body-bg) 65%, darkgray),
+		color-mix(in srgb, var(--body-bg) 85%, lightgray));
+	--shadow: 0 4px 12px -3px var(--shadow-color);
 }
 
 [data-theme-pref="light"] { color-scheme: light; }

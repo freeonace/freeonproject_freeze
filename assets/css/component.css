@@ -197,3 +197,98 @@
 	inset: 0;
 	z-index: 1;
 }
+
+.selector {
+	position: relative;
+	display: inline-block;
+}
+
+.selector-menu {
+	position: absolute;
+	top: calc(100% + 6px);
+	left: 0;
+	z-index: 50;
+	min-width: 100%;
+	width: max-content;
+	max-width: min(300px, calc(100vw - 1rem));
+	padding: var(--space-1);
+	background: var(--body-bg);
+	color: var(--body-fg);
+	border: solid var(--border-width) var(--border-color);
+	border-radius: var(--card-radius);
+	box-shadow: var(--shadow);
+	translate: var(--shift-x, 0px) 0;
+
+	visibility: hidden;
+	opacity: 0;
+	transform: translateY(-4px);
+	transition: opacity .14s ease, transform .14s ease, visibility 0s linear .14s;
+}
+
+.selector-menu.is-open {
+	visibility: visible;
+	opacity: 1;
+	transform: none;
+	transition-delay: 0s;
+}
+
+.selector-menu.is-right { left: auto; right: 0; }
+.selector-menu.is-up { top: auto; bottom: calc(100% + 6px); transform: translateY(4px); }
+.selector-menu.is-up.is-open { transform: none; }
+
+.selector-item {
+	display: block;
+	padding: calc(var(--space-1) * 1.15) calc(var(--space-1) * .75);
+	border-radius: var(--radius-base);
+	color: var(--navbar-link, var(--body-fg));
+	font-size: .9rem;
+	text-decoration: none;
+	cursor: pointer;
+	border: 0;
+	width: 100%;
+	text-transform: ;
+	background-color: transparent;
+	transition: background-color .2s ease-in-out, color .2s ease-in-out;
+
+	.material-symbols-outlined {
+		font-size: 1.15rem;
+	}
+}
+
+.selector-item:hover {
+	color: var(--navbar-brand, var(--body-fg));
+	background-color: light-dark(
+		oklch(from var(--body-bg, var(--olivedrab-500)) calc(l * .975) calc(c * .975) calc(h * .975)),
+		oklch(from var(--black, var(--olivedrab-500)) calc(l * 1.5) calc(c * 1.5) calc(h * 1.5))
+	);
+}
+.selector-item:focus-visible { outline: 2px solid var(--body-bg); outline-offset: -2px; }
+
+.selector-item.active {
+	background-color: var(--primary, transparent);
+	color: var(--body-sub, var(--body-fg));
+	background-image: var(--gradient);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.selector-menu { transition: none; }
+}
+
+.dvd {
+	width: var(--border-width);
+	background-color: var(--border-color);
+	align-self: stretch;
+	min-height: 1em;
+	display: inline-block
+}
+
+.info-none {
+	--info-none-fg: light-dark(
+		color-mix(in oklch, var(--body-fg) 20%, lightgray),
+		color-mix(in oklch, var(--body-fg) 20%, darkgray)
+	);
+
+	pointer-events: none;
+	user-select: none;
+	color: var(--info-none-fg);
+}

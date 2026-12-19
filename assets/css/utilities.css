@@ -113,6 +113,16 @@
 .fs-2xl { font-size: var(--fs-2); }
 .fs-3xl { font-size: var(--fs-1); }
 
+.uppercase { text-transform: uppercase; }
+.capitalize { text-transform: capitalize; }
+.lowercase { text-transform: lowercase; }
+
+.line-1 { line-height: var(--line-height); }
+.line-base { line-height: var(--line-height-base); }
+.line-sm { line-height: var(--line-height-sm); }
+.line-md { line-height: var(--line-height-md); }
+.line-lg { line-height: var(--line-height-lg); }
+
 .primary-theme {
 	--theme-color: var(--primary-color);
 	--theme-fg: var(--primary-fg);
@@ -609,6 +619,10 @@
 .bottom-0 { inset-block-end: 0; }
 .start-0  { inset-inline-start: 0; }
 .end-0    { inset-inline-end: 0; }
+
+.shadow {
+	box-shadow: var(--shadow);
+}
 
 @media ( width >= 425px ) {
 	.sm-flex { display: flex; }

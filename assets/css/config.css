@@ -1,5 +1,7 @@
 :root, :host {
 	--font-main: "Google Sans Flex", sans-serif;
+	--font-brand: "Stack Sans Notch", sans-serif;
+	--font-primary: "Geom", sans-serif;
 	--z-navbar: 1000;
 	--hover-shift: .08;
 

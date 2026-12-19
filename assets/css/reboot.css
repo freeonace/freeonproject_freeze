@@ -42,6 +42,12 @@ a {
 	}
 }
 
+button,
+a,
+[role="button"] {
+	-webkit-tap-highlight-color: transparent;
+}
+
 b, strong {
 	font-weight: var(--fw-bolder);
 }

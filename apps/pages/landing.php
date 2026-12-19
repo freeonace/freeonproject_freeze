@@ -1,2 +1,2 @@
 <?php bare_layout(); ?>
-<div>A</div>
+<div></div>

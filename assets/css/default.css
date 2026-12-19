@@ -1,5 +1,5 @@
 @charset "UTF-8";
-@layer config, root, reboot, layout, component, mod, team, utilities;
+@layer config, root, reboot, layout, component, mod, team, utilities, landing;
 
 @import url("scheme.css");
 @import url("site.css");
@@ -16,3 +16,4 @@
 @import url("mod.css") layer(mod);
 @import url("team.css") layer(team);
 @import url("utilities.css") layer(utilities);
+@import url("landing.css") layer(landing);

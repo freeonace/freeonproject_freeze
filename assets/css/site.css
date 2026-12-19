@@ -23,7 +23,7 @@
 	--primary-link: var(--primary);
 
 	--body-bg: light-dark(
-		color-mix(in oklch, white 95%, var(--primary)),
+		color-mix(in oklch, white 92.5%, var(--primary)),
 		color-mix(in oklch, black 85%, var(--primary))
 	);
 	--navbar-brand: light-dark(
@@ -37,13 +37,13 @@
 	);
 
 	--navbar-primary: light-dark(
-		color-mix(in oklch, gray 2.5%, var(--body-bg)),
+		color-mix(in oklch, white 25%, var(--body-bg)),
 		color-mix(in oklch, var(--primary) 17.5%, black)
 	);
 
 	--navbar-secondary: light-dark(
-		color-mix(in oklch, white 25%, var(--body-bg)),
-		color-mix(in oklch, gray 10%, var(--body-bg))
+		color-mix(in oklch, white 22.5%, var(--body-bg)),
+		color-mix(in oklch, gray 2.5%, var(--body-bg))
 	);
 
 	--footer: light-dark(
@@ -76,13 +76,13 @@
 	);
 
 	--navbar-primary: light-dark(
-		color-mix(in oklch, gray 5%, var(--body-bg)),
-		color-mix(in oklch, var(--primary) 25%, black)
+		color-mix(in oklch, white 50%, var(--body-bg)),
+		color-mix(in oklch, black 70%, var(--primary))
 	);
 
 	--navbar-secondary: light-dark(
 		color-mix(in oklch, white 25%, var(--body-bg)),
-		color-mix(in oklch, black 70%, var(--primary))
+		color-mix(in oklch, var(--primary) 17.5%, black)
 	);
 
 	--footer: light-dark(
@@ -144,13 +144,13 @@
 	);
 
 	--navbar-primary: light-dark(
-		color-mix(in oklch, white 5%, var(--body-bg)),
-		color-mix(in oklch, var(--primary) 2.5%, black)
+		color-mix(in oklch, white 25%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 25%, black)
 	);
 
 	--navbar-secondary: light-dark(
-		color-mix(in oklch, white 50%, var(--body-bg)),
-		color-mix(in oklch, black 77.5%, var(--primary))
+		color-mix(in oklch, white 10%, var(--body-bg)),
+		color-mix(in oklch, black 80%, var(--primary))
 	);
 
 	--footer: light-dark(
@@ -178,13 +178,13 @@
 	);
 
 	--navbar-primary: light-dark(
-		color-mix(in oklch, lightgray 10%, var(--body-bg)),
-		color-mix(in oklch, var(--primary) 20%, black)
+		color-mix(in oklch, lightgray 20%, var(--body-bg)),
+		color-mix(in oklch, var(--primary) 25%, black)
 	);
 
 	--navbar-secondary: light-dark(
-		color-mix(in oklch, white 15%, var(--body-bg)),
-		color-mix(in oklch, black 70%, var(--primary))
+		color-mix(in oklch, white 20%, var(--body-bg)),
+		color-mix(in oklch, black 80%, var(--primary))
 	);
 
 	--footer: light-dark(
